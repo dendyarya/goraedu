@@ -1725,3 +1725,44 @@ format:check` passed. The upgrade was not run (owner's decision).
 - Deploy: run 46136910933 succeeded.
 - Unreachable from the shell: docs.legis.wisconsin.gov, dsps.wi.gov and www.aws.org (read with WebFetch). The DSPS
   journeyman electrician web page showed a captcha to WebFetch, so only the code and Form #3106 were used.
+
+## 2026-11-28 (second run, scheduled 12:40 p.m. ET, started 12:40 p.m. ET)
+
+- 3 posts were out today, so this run had room for 3 or 4 explainers. It published 0 rule changes and 4 explainers (day
+  total 7).
+- Published (each checked by a separate agent that re-fetched the official text):
+  - `oxy-fuel-service-piping-materials-joints-testing-osha-1910-253-d` (explainer, Welding certification; eCFR 29 CFR
+    1910.253(d); the general industry welding guide says service piping is not covered in detail, and the 1910.253(e)
+    post only mentions it). Checker confirmed every quote; fix: ANSI B31.1 described as applying "except where it
+    conflicts with" the two (d)(1)(i)(A) rules instead of "with two added conditions".
+  - `cdl-tank-vehicle-endorsement-n-knowledge-test-383-119` (explainer, CDL; eCFR 49 CFR 383.119, 383.93, 383.5,
+    383.25, 383.133, 383.135; 383.119 was cited by no guide, question set or post). Fixes: "does not set a passing score"
+    replaced with the 80 percent rule in 383.135(a)(1) and the set-number-of-questions rule in 383.133(b)(2)(iv) (both
+    added as sources), 383.25 added as a source with the full N limit for CLP holders, quote punctuation of
+    383.93(c)(3).
+  - `wisconsin-home-inspector-registration-40-hours-exam-40-hours-ce` (explainer, Home inspector licensing; Wis. Stat.
+    440.972 to 440.974 on docs.legis.wisconsin.gov, read with WebFetch; Wisconsin home inspector was not yet covered).
+    The statute's cross-references do not match the paragraph letters shown (440.973(3) and 440.972(1m) cite (1)(b) and
+    (1)(d), which are not in the text; 440.972(1)(bg) cites 440.974(1)(ag), which is not there), so the post avoids
+    those letters and says the lists do not match. Fixes: (1)(c) quoted in pieces instead of paraphrased (the and/or
+    connector could not be pinned down), full 440.973(2) sentence, (1m) quote "under sub. (1)", Administrative Code
+    claim removed. No fees.
+  - `south-dakota-plumber-license-four-years-apprentice-1900-hours` (explainer, Plumbing licensing; ARSD 20:53:03:02 and
+    20:53:03:05 on sdlegislature.gov and the DLR plumbing licensing page, read with WebFetch; South Dakota was not yet
+    covered). Fixes: "journeyman" claim limited to the pages cited, apprentice sentence reworded so the exam and 3,800
+    hours belong to the apprentice, kind of experience for the 3,800 hours added. Exam content and renewal/CE pages not
+    read, and the post says so. No fees.
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. Welding certification (16) first, this time from an eCFR
+  paragraph the guide leaves out instead of an AWS page; then Home inspector and Plumbing licensing (17 each) with
+  states not yet covered; then CDL (18, none today), from a section no guide, question set or post cites (checked by
+  script against the eCFR structure).
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-11-28 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from 2026-05-01) returned the two May
+  26, 2026 HFC documents.
+- Build: `npm ci` needed (node_modules missing). `npm run check` failed twice with a Next.js "SecurityFatalError" upgrade
+  notice (Next.js 16.4.3) printed by the build itself, then passed on the third run with no change; `npm run
+format:check` passed. No upgrade was run (not part of this task); the owner may want to look at the Next.js advisory.
+- Deploy: run 46173272810 succeeded.
+- Unreachable from the shell: docs.legis.wisconsin.gov, sdlegislature.gov and dlr.sd.gov (read with WebFetch). The
+  Wisconsin statute page showed no currency date; the standalone 440.972 and 440.973 URLs failed (robots).
