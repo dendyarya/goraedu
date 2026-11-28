@@ -1766,3 +1766,38 @@ format:check` passed. No upgrade was run (not part of this task); the owner may 
 - Deploy: run 46173272810 succeeded.
 - Unreachable from the shell: docs.legis.wisconsin.gov, sdlegislature.gov and dlr.sd.gov (read with WebFetch). The
   Wisconsin statute page showed no currency date; the standalone 440.972 and 440.973 URLs failed (robots).
+
+## 2026-11-28 (third run, scheduled 6:40 p.m. ET, started 6:40 p.m. ET)
+
+- 7 posts were out today, so this run had room for 3 explainers. It published 0 rule changes and 3 explainers (day total
+  10).
+- Published (drafted by separate agents from eCFR text fetched this run via the versioner API, up to date as of
+  2026-11-25; each checked by another separate agent; all quotes re-verified by script after fixes):
+  - `oxygen-fuel-gas-cylinder-manifolds-capacity-limits-osha-1910-253-c` (explainer, Welding certification; eCFR 29 CFR
+    1910.253(c); the general industry welding guide lists manifolds as not covered in detail, and no post cited (c)).
+    Fixes: summary keeps the outdoor/separate-room exception for fuel-gas and the (c)(2)(iv) exception for oxygen
+    ("generally"), "a minimum distance of 20 feet", bulk-system scope and measurement conditions from (c)(2)(v), hose
+    rule limited to hose "subject to cylinder pressure", (c)(1)(iv) context on carbide storage. "Should" in (c)(2)(iv)
+    kept and flagged.
+  - `osha-steel-erection-fall-protection-15-feet-connectors-cdz-1926-760` (explainer, OSHA construction safety; eCFR 29
+    CFR 1926.750, 1926.751, 1926.760, 1926.761; no Subpart R section was cited anywhere, and the fall protection guide
+    lists steel erection as not covered). Fixes: summary says a CDZ "may be established" (permissive) and names the
+    connector rule for over 15 and up to 30 feet and leading-edge workers; appendix D pointer worded as in (c)(3). Card
+    regenerated once (title wrapped badly).
+  - `ground-water-rule-reporting-recordkeeping-141-405` (explainer, Drinking water operator; eCFR 40 CFR 141.405,
+    141.402, 141.403; 141.405 was cited by no guide, question set or post). Fixes: summary keeps the scope of (a)(1) and
+    (a)(3) and says the system documents that it met the State criteria, unsourced "exams are set by States" removed,
+    wholesale answer limited to systems "required to perform compliance monitoring", (a)(3) prose keeps "subject to
+    141.402(a)", full "lowest daily residual disinfectant concentration".
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. Welding certification (17, one today) first; then OSHA
+  construction safety (18, none today); then Drinking water operator (18, one today), all from sections no guide,
+  question set or post cites (checked by script against the eCFR structure).
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-11-28 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from 2026-05-01) returned the two May
+  26, 2026 HFC documents.
+- Build: `npm ci` needed (node_modules missing). `npm run check` failed once with the same Next.js "SecurityFatalError"
+  advisory notice as the second run, then passed on retry with no change; `npm run format:check` passed. No upgrade was
+  run; the owner may want to look at the Next.js advisory.
+- Deploy: run 46203430015 succeeded.
+- Unreachable: none needed (eCFR and federalregister.gov APIs reached from the shell).
