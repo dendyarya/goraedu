@@ -1801,3 +1801,47 @@ format:check` passed. No upgrade was run (not part of this task); the owner may 
   run; the owner may want to look at the Next.js advisory.
 - Deploy: run 46203430015 succeeded.
 - Unreachable: none needed (eCFR and federalregister.gov APIs reached from the shell).
+
+## 2026-11-29 (first run, scheduled 5:40 a.m. ET, started 5:39 a.m. ET)
+
+- 0 posts were out today, so this run had room for 3 or 4 explainers. It published 0 rule changes and 3 explainers (day
+  total 3).
+- Published (each checked by a separate agent that re-fetched the official text; quotes script-checked for the eCFR
+  posts):
+  - `calcium-carbide-storage-packaging-600-5000-pounds-osha-1910-253-g` (explainer, Welding certification; eCFR 29 CFR
+    1910.253(g), versioner API as of 2026-11-25; the general industry welding guide lists calcium carbide storage as not
+    covered in detail, and no post cited (g)). Fixes: inner label quote uses single quotes, unsourced intro sentence on
+    acetylene generators removed, summary says (g)(3)(ii) to (iv) are separate rules, not conditions.
+  - `radio-frequency-radiation-protection-guide-warning-sign-osha-1910-97` (explainer, OSHA general industry safety;
+    eCFR 29 CFR 1910.97, as of 2026-11-25; cited by no guide, question set or post). Fixes: "mW/cm.²" rendered with the
+    source's superscript inside the quote, inner sign text in single quotes, unsourced opener reworded. "Should" in the
+    radiation protection guide definition kept and flagged.
+  - `nevada-certified-residential-inspector-40-hours-exam-25-observed-inspections-20-hours-ce` (explainer, Home inspector
+    licensing; NAC 645D (Rev. 4/13/2026) and NRS 645D on www.leg.state.nv.us, read with WebFetch; Nevada was not yet
+    covered). Drafted by a separate agent; the checker confirmed every quote verbatim on the live pages and that the 25
+    inspections are observed (reports only for applicants certified in another state). Fixes: two quotes end before the
+    source sentence does (period moved outside, 645D.160 quote extended), inspector half of the CE safety topic added,
+    summary keeps the out-of-state alternative and "active certificate", 645D.080 added to the source title. No fee,
+    insurance or penalty amounts.
+- Held (not published): `montana-journeyman-electrician-license-8000-hours-exam-16-hours-ce` (Electrician licensing).
+  The draft rested on the Board's laws and rules booklet ("Statute/Rules as of June 07, 2024") and the journeyman
+  checklist (Rev. 07/22/2024). The checker found the booklet's ARM 24.141.2102(1) "for each year in the renewal cycle"
+  appears to misprint the 2024 amendment ("during the renewal cycle"), and that 2025 HB 497 amended MCA 37-68-305(1)(a)
+  and 2025 HB 414 repealed MCA 37-1-305 (temporary practice permits), so the booklet is not current; mca.legmt.gov
+  (permission timed out) and rules.mt.gov (empty page) could not be read to confirm the current text. The checklist's
+  residential-only wording also conflicts with the statute. Draft and card deleted; a later run can retry Montana from
+  the current MCA and ARM.
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. The five 18-explainer topics: Welding certification, OSHA
+  general industry safety (eCFR sections no guide, question set or post cites, checked by script against the eCFR
+  structure), Home inspector licensing (Nevada) and Electrician licensing (Montana, held). Plumbing licensing left for a
+  later run.
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-11-28 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from 2026-05-01) returned the two May
+  26, 2026 HFC documents.
+- Build: `npm ci` needed (node_modules missing). `npm run check` stopped once with the Next.js security upgrade
+  recommendation, then passed on retry with no change; `npm run format:check` passed. No upgrade was run (not part of
+  this task); the owner may want to look at the Next.js advisory.
+- Deploy: run 46255447916 succeeded.
+- Unreachable from the shell: www.leg.state.nv.us and boards.bsd.dli.mt.gov (read with WebFetch); mca.legmt.gov and
+  rules.mt.gov not readable with WebFetch either.
