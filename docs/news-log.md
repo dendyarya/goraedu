@@ -1885,3 +1885,36 @@ format:check` passed. No upgrade was run (not part of this task); the owner may 
 - Deploy: run 46292533964 succeeded.
 - Unreachable from the shell: admincode.legislature.state.al.us, pgfb.alabama.gov, sdlegislature.gov and dlr.sd.gov
   (read with WebFetch); sdlegislature.gov statute pages for SDCL 36-16-2 and 36-16-25 not readable with WebFetch either.
+
+## 2026-11-29 (third run, scheduled 6:40 p.m. ET, started 6:40 p.m. ET)
+
+- 7 posts were out today, so this run had room for 3 explainers. It published 0 rule changes and 3 explainers (day total
+  10, the ceiling).
+- Published (each checked by a separate agent that re-fetched the eCFR text; quotes also script-checked against the
+  versioner API text as of 2026-11-25):
+  - `ucmr-unregulated-contaminant-results-reporting-90-30-days-141-35` (explainer, Drinking water operator; eCFR 40 CFR
+    141.35 and 141.40; 141.35 was cited by no guide, question set or post). Checker fixes: the 90/30-day steps, the
+    highest-value rule and the no-previous-data rule now say they are large-system paragraphs (141.35(c)); small-system
+    sentence from 141.40(a)(2)(ii) added (EPA does the analysis and reporting); intro no longer says "do not yet have a
+    standard"; CCR link described as the delivery-deadlines explainer; subpart O citation added.
+  - `laundry-machinery-door-hold-open-steam-pipes-7-feet-osha-1910-264` (explainer, OSHA general industry safety; eCFR
+    29 CFR 1910.264, Subpart R; cited by no guide, question set or post). Checker found no factual errors; fixes: the
+    (c)(2)(v) exception quotes the provisions it names, the relief-valve condition kept in the summary, "immediate"
+    repairs or adjustments, "now" dropped before "[Reserved]".
+  - `portable-acetylene-generator-rules-10-feet-room-size-osha-1910-253-f` (explainer, Welding certification; eCFR 29
+    CFR 1910.253(f); the welding study guide lists acetylene generators as not covered in detail). Checker fixes:
+    summary says "not used within 10 feet" and "salt or other corrosive chemicals"; (f)(7) no longer described as
+    applying to all generators. The eCFR's "l psig" typo in (f)(2)(iii) is paraphrased as 1 psig, not quoted.
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. Drinking water operator (19, none today) first; then two of
+  the 19-explainer topics with one post today, through eCFR sections no page cites (OSHA general industry safety,
+  Welding certification). OSHA 1910.142 (temporary labor camps) considered and dropped (scope ties to 29 CFR 1928 and
+  other housing rules).
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-11-29 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from 2026-05-01) returned the two May
+  26, 2026 HFC documents.
+- Build: `npm ci` needed (node_modules missing). `npm run check` stopped once with the Next.js security upgrade
+  recommendation, then passed on retry with no change; `npm run format:check` passed. No upgrade was run; the owner may
+  want to look at the Next.js advisory.
+- Deploy: run 46325341095 succeeded.
+- Unreachable sources: none (eCFR and the Federal Register API answered from the shell).
