@@ -1845,3 +1845,43 @@ format:check` passed. No upgrade was run (not part of this task); the owner may 
 - Deploy: run 46255447916 succeeded.
 - Unreachable from the shell: www.leg.state.nv.us and boards.bsd.dli.mt.gov (read with WebFetch); mca.legmt.gov and
   rules.mt.gov not readable with WebFetch either.
+
+## 2026-11-29 (second run, scheduled 12:40 p.m. ET, started 12:39 p.m. ET)
+
+- 3 posts were out today, so this run had room for 3 or 4 explainers. It published 0 rule changes and 4 explainers (day
+  total 7).
+- Published (each checked by a separate agent that re-fetched the official text; eCFR quotes also script-checked):
+  - `osha-demolition-debris-chutes-enclosed-gate-guardrail-1926-852` (explainer, OSHA construction safety; eCFR 29 CFR
+    1926.852, versioner API as of 2026-11-25; cited by no guide, question set or post, checked by script against the
+    eCFR structure). Checker found no errors; links added to the related 1926.252 and 1926.850 explainers.
+  - `cdl-drug-alcohol-policy-educational-materials-certificate-of-receipt-382-601` (explainer, CDL; eCFR 49 CFR 382.601,
+    as of 2026-11-25; cited by no guide, question set or post). Checker found no errors; summary now says "requirements
+    of Part 382" and (a)(2) wording kept to "representatives of employee organizations (such as unions)".
+  - `alabama-journeyman-plumber-certificate-two-years-exam-continuing-education` (explainer, Plumbing licensing; Ala.
+    Admin. Code 720-X-4-.01, 720-X-5-.01 and chapter 720-X-21 on admincode.legislature.state.al.us, the board's copy of
+    chapter 720-X-21 (revised 11/14/24) and pgfb.alabama.gov pages, all read with WebFetch; Alabama was not yet
+    covered). Drafted by a separate agent. The checker found the draft gave the amended r. 720-X-21-.02 (four CE hours
+    per certification for dual holders; effective July 13, 2026, operative January 1, 2027) as current; fixed to quote
+    the rule in force for 2026 (two hours per certification, matching the board's Q&A) and state the 2027 change. Also
+    fixed: "International Plumbing Code, 2021" quoted as the page lists it, a split quote joined, exam-format sentence
+    no longer limited to in-state applicants, /plumbing/ link added (cluster is available). No fee or penalty amounts.
+    Code of Alabama not used (no .gov copy found).
+  - `south-dakota-journeyman-electrician-license-8000-hours-exam-16-hours-ce` (explainer, Electrician licensing; ARSD
+    20:44:16:03, :08, :09, :10, 20:44:17:01, :03 on sdlegislature.gov and the DLR Electrical Commission licensing and CE
+    pages, read with WebFetch; South Dakota electrical not yet covered). Drafted by a separate agent. Fixes: full exam
+    sentence "The questions or problems, or both, ..." quoted, lineman credit keeps "as described in § 20:44:16:13",
+    transcript requirement added for BSEE and wiring school, /electrician/ link added. The commission's proposed rules
+    PDF only touches fee rules, not the rules quoted. SDCL 36-16-2 and 36-16-25 could not be read and are not used.
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. Plumbing licensing and Electrician licensing (18 each, none
+  published today) first, then OSHA construction safety and CDL (19 each, none today). Montana electrician not retried.
+  OSHA 1926.952 (job briefing) was considered and dropped because the general industry power-generation guide already
+  covers the matching 1910.269 text.
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-11-29 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from 2026-05-01) returned the two May
+  26, 2026 HFC documents.
+- Build: `npm run check` stopped once with the Next.js security upgrade recommendation, then passed on retry with no
+  change; `npm run format:check` passed. No upgrade was run; the owner may want to look at the Next.js advisory.
+- Deploy: run 46292533964 succeeded.
+- Unreachable from the shell: admincode.legislature.state.al.us, pgfb.alabama.gov, sdlegislature.gov and dlr.sd.gov
+  (read with WebFetch); sdlegislature.gov statute pages for SDCL 36-16-2 and 36-16-25 not readable with WebFetch either.
