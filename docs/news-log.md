@@ -1918,3 +1918,43 @@ format:check` passed. No upgrade was run (not part of this task); the owner may 
   want to look at the Next.js advisory.
 - Deploy: run 46325341095 succeeded.
 - Unreachable sources: none (eCFR and the Federal Register API answered from the shell).
+
+## 2026-11-30 (first run, scheduled 5:40 a.m. ET, started 5:40 a.m. ET)
+
+- No posts were out today, so this run had room for 3 or 4 explainers. It published 0 rule changes and 3 explainers (day
+  total 3).
+- Published (each checked by a separate agent that re-read the official text):
+  - `osha-precast-concrete-lift-slab-lifting-inserts-jacks-1926-704-1926-705` (explainer, OSHA construction safety; eCFR
+    29 CFR 1926.704, 1926.705 and 1926.700, versioner API as of 2026-11-25; neither section was cited by any guide,
+    question set or post). Checker script-matched all 26 quotes; one fix: 1926.705(p) now keeps the employer's
+    alternative ("other measures, such as the use of locking or blocking devices").
+  - `oklahoma-journeyman-electrician-license-8000-hours-exam-12-hours-ce` (explainer, Electrician licensing; OAC
+    158:40 as posted by the Oklahoma CIB, "Permanent Rules Effective 07/11/2026", and CIB journeyman, testing and CE
+    pages, read with WebFetch; Oklahoma not yet covered). Drafted by a separate agent. Checker fix: a comma moved outside
+    the 158:40-9-4(a)(1) quote. The CIB's proposed 2027 Chapter 40 amendments are described as proposed only.
+  - `arkansas-journeyman-plumber-license-four-years-exam-annual-renewal` (explainer, Plumbing licensing; Arkansas
+    Department of Health Plumbing Licensing Rules (eff. Sept 5, 2024), its posted copy of Ark. Code 17-38, the ADH
+    plumbing page, 2026 exam application instructions and study guide outline, read with WebFetch; Arkansas not yet
+    covered). Drafted by a separate agent. Checker fixes: II(a)(iii) now limited to applicants not licensed in another
+    state; II(a)(iv) quoted in full; the affidavit sentence's subject is the application; the extreme-hardship waiver
+    in II(a)(vi) added. The post says the rules and law set no CE hour count for journeymen (the 8 hours are for
+    inspectors). Checker found no later amendment to the quoted 17-38 sections (SB493 of 2025 died in committee).
+- Held (not published): Mississippi home inspector license (Home inspector licensing). New Jersey was tried first but
+  N.J.A.C. 13:40-15 and the law PDF could not be read. The Mississippi draft quoted the file MHID posts as "July 1 2024 -
+  License Law", which is HB 1324 (2024) "As Passed the House"; the checker found HB 1324 died in Senate committee and the
+  enacted law is SB 2788 (2024), whose official text on billstatus.ls.state.ms.us could not be read (fetch blocked). Not
+  published from an unofficial copy. A later run can retry with the enacted SB 2788 text.
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. The three 19-explainer topics (Electrician, Plumbing, Home
+  inspector) first, then OSHA construction safety (20) through sections no page cites. 1926.305 (jacks) dropped because
+  the 1910.244 post covers the same rules.
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-11-29 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from 2026-05-01) returned the two May
+  26, 2026 HFC documents.
+- Build: `npm ci` needed (node_modules missing). `npm run check` stopped once with the Next.js security upgrade
+  recommendation, then passed on retry with no change; `npm run format:check` passed. No upgrade was run; the owner may
+  want to look at the Next.js advisory.
+- Deploy: run 46404580540 succeeded.
+- Unreachable from the shell: oklahoma.gov/cib, healthy.arkansas.gov, mhid.ms.gov, mab.ms.gov, legislature.ms.gov (read
+  with WebFetch); njconsumeraffairs.gov rules and law PDFs and billstatus.ls.state.ms.us not readable with WebFetch
+  either.
