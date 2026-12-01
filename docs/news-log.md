@@ -2002,3 +2002,45 @@ format:check` passed. No upgrade was run (not part of this task); the owner may 
 format:check` passed. No upgrade was run.
 - Unreachable from the shell: flsenate.gov (403; read with WebFetch). The 2026 flsenate.gov pages for ss. 468.8315,
   468.8319 and 468.831 could not be fetched with WebFetch either (permission not answered).
+
+## 2026-12-01 (second run, scheduled 12:40 p.m. ET, started 12:40 p.m. ET)
+
+- 4 posts were already out today, so this run had room for 4 explainers. It committed 0 rule changes and 4 explainers
+  (day total 8). **Not live yet:** Deploy run 46708288715 failed at "Security audit (fail on high or critical)" again
+  (critical `cross-spawn` advisory via eslint, plus Next.js advisories; `npm audit` still reports 1 critical). No
+  dependency change was made (outside this run's scope); the posts go live with the first deploy after the owner fixes it.
+- Committed (each checked by a separate agent that re-read the official text):
+  - `osha-construction-circuits-over-600-volts-1926-408` (explainer, Electrician licensing; eCFR 29 CFR 1926.408(a),
+    text current to 2026-11-27, source note 1986/1996; the construction electrical guide says it does not cover special
+    systems; no post cites 1926.408). Checker confirmed all quotes. Fixes: summary limits the qualified-persons-only
+    open runs to non-metallic-sheathed cable, bare conductors or busbars; dropped an added "only" before the breaker
+    permission; intro no longer states unsourced scope claims.
+  - `welding-filter-lens-shade-number-guide-osha-1910-252-b-2` (explainer, Welding certification; eCFR 29 CFR
+    1910.252(b)(2), current to 2026-11-27; the general industry welding guide says it does not reproduce the shade
+    table). Checker matched all 15 table rows and every quote. Fixes: summary wording of (I) (the radiant-energy
+    transmission test of any listed standard); spectacles exception in (b)(2)(i)(B) added; unsourced opening sentence
+    replaced; "All operators and attendants".
+  - `oklahoma-journeyman-plumber-license-3-years-exam-6-hours-ce` (explainer, Plumbing licensing; OAC 158:30 as posted
+    by the CIB, "Permanent Rules Effective 10/1/2024", and CIB pages; drafted by a separate agent). Checker fixes:
+    (k)(3) out-of-state route keeps the reciprocity-agreement condition; full "verifiable through apprentice
+    registration" sentence; 5-1(a)(4) registration conditions (no fee amount); (n) "from a school approved by the
+    Committee"; the Chapter 30 rule impact statement (HB3462) amendments called proposed, with no effective date given;
+    /plumbing/ described as lead-free and trenching topics, not license exam prep.
+  - `alaska-home-inspector-license-registration-exam-8-hours-ce` (explainer, Home inspector licensing, second today;
+    AS 08.18 and 12 AAC 22 compilation "Rev. 12/02/2022", forms 08-4001 (Rev. 01/02/2026) and 08-4312 (Rev.
+    04/20/2026), division program page; drafted by a separate agent). Checker fixes: "registered rather than licensed";
+    associate supervision scope; current form names only the NHIE for existing homes (noted next to the regulation's
+    three exams); bond, insurance and fees required under 12 AAC 22.010 (no amounts); renewal form sets first-renewal
+    hours by first-issue date; 12 AAC 22.200(a) "may apply for renewal" with its conditions; summary adds bond,
+    insurance and fees.
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. The three 20-explainer topics with no post today
+  (Electrician, Plumbing, Welding), then Home inspector licensing (20, one today). eCFR sections picked where the
+  matching study guide's notCovered text names them.
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-12-01 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from 2026-05-01) returned the two May
+  26, 2026 HFC documents.
+- Build: `npm ci` needed (node_modules missing); `npm run check` and `npm run format:check` passed.
+- Unreachable from the shell: oklahoma.gov and commerce.alaska.gov (proxy 403; read with WebFetch, whose summarizer
+  returns quotes in short pieces, so long quotes were verified piecewise). The end of one sentence on the CIB Continuing
+  Education page could not be confirmed word for word and is kept outside quotation marks.
