@@ -2044,3 +2044,29 @@ format:check` passed. No upgrade was run.
 - Unreachable from the shell: oklahoma.gov and commerce.alaska.gov (proxy 403; read with WebFetch, whose summarizer
   returns quotes in short pieces, so long quotes were verified piecewise). The end of one sentence on the CIB Continuing
   Education page could not be confirmed word for word and is kept outside quotation marks.
+
+## 2026-12-01 (third run, scheduled 6:40 p.m. ET, started 6:39 p.m. ET)
+
+- 8 posts were already out today, so this run had room for 2 explainers. It committed 0 rule changes and 2 explainers
+  (day total 10). **Not live yet:** Deploy run 46772949137 failed at "Security audit (fail on high or critical)" again
+  (same dependency advisories as the earlier runs today). No dependency change was made (outside this run's scope); the
+  posts go live with the first deploy after the owner fixes it.
+- Committed (each checked by a separate agent that re-read the official text):
+  - `osha-steel-erection-column-anchorage-4-anchor-rods-1926-755` (explainer, OSHA construction safety; eCFR 29 CFR
+    1926.755, 1926.752 and 1926.751 definitions, current to 2026-11-30, no eCFR version change since 2017; 1926.755 and
+    1926.752 are cited by no guide or post). Checker confirmed all quotes, cites and numbers. Fixes: full 1926.751 "post"
+    definition quoted; summary names the controlling contractor's duty under 752(a) and the 755(b) condition; link to
+    the steel erection fall protection post added.
+  - `osha-temporary-labor-camp-requirements-1910-142` (explainer, OSHA general industry safety, second today; eCFR 29 CFR
+    1910.142, source note last amendment 2005; cited by no guide or post). Checker confirmed every quote, ratio and
+    condition. Fixes: summary toilet ratio "of each sex"; (l)(2) report goes to the health authority and keeps the
+    symptom list; (a)(2) "principal camp area ... sleeping quarters".
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. OSHA construction safety (21, none today) first; then OSHA
+  general industry safety (21, one today) from an uncited 1910 section (script check of the eCFR structure). Home
+  inspector licensing (two today) not eligible.
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-12-01 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from 2026-05-01) returned the two May
+  26, 2026 HFC documents.
+- Build: `npm run check` stopped once on the npm advisory lookup and passed on retry; `npm run format:check` passed.
+- Unreachable: none (eCFR and the Federal Register API were reachable).
