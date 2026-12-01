@@ -1958,3 +1958,47 @@ format:check` passed. No upgrade was run (not part of this task); the owner may 
 - Unreachable from the shell: oklahoma.gov/cib, healthy.arkansas.gov, mhid.ms.gov, mab.ms.gov, legislature.ms.gov (read
   with WebFetch); njconsumeraffairs.gov rules and law PDFs and billstatus.ls.state.ms.us not readable with WebFetch
   either.
+
+## 2026-12-01 (first run, scheduled 5:40 a.m. ET, started 5:40 a.m. ET)
+
+- No posts were out today, so this run had room for 3 or 4 explainers. It committed 0 rule changes and 4 explainers (day
+  total 4). **Not live yet:** the Deploy workflow (run 46633120613) failed at "Security audit (fail on high or
+  critical)", before the build, because `npm audit --audit-level=high` now reports a critical advisory for
+  `cross-spawn` 7.0.6 (GHSA-ghv9-86vm-4v8m, pulled in by eslint 9.39.5, dev only; `npm audit fix` is offered). The same
+  step already failed on a re-run of the 2026-11-30 log commit (run 46621767953, 09:57 UTC). The posts themselves pass
+  `npm run check` and `npm run format:check` locally; they go live with the first deploy after the owner fixes the
+  dependency. No dependency change was made (outside this run's scope).
+- Committed (each checked by a separate agent that re-read the official text):
+  - `cdl-dot-medical-examiners-disagree-fmcsa-conflict-resolution-391-47` (explainer, CDL; eCFR 49 CFR 391.47, last
+    amended 2023-11-17; in no guide, question set or post). Checker confirmed all quotes and cites. Fixes: (d)(2) reply
+    evidence "should" include records (not "must"); (d)(3) a party "includes" (not "defines"); "each party" replies.
+  - `aircraft-drinking-water-rule-disinfection-coliform-sampling-141-803` (explainer, Drinking water operator; eCFR 40 CFR
+    141 Subpart X, no substantive change since 2016-12-28; Subpart X is in no guide or post). Checker confirmed 25
+    quotes and the Table B-1 pairing from the raw XML. Fixes: summary keeps "board only finished water"; single-tap and
+    fewer-than-three-taps exceptions added; 141.803(d) "includes, but need not be limited to" and "where feasible";
+    (c)(2)(ii) "physically disconnected or shut off"; E. coli-positive repeat/follow-up cases noted.
+  - `osha-rubber-plastics-mills-calenders-safety-trip-stopping-distance-1910-216` (explainer, OSHA general industry
+    safety; eCFR 29 CFR 1910.216, source note last amendment 1996; in no guide or post). Checker matched all 29 quotes.
+    Fixes: summary keeps "or be caught between a roll and an adjacent object"; (d) sentence now says only that (d)
+    names the (b) and (c) devices. The 100 fpm example is labeled as our own arithmetic.
+  - `florida-home-inspector-license-120-hours-exam-14-hours-ce` (explainer, Home inspector licensing; Florida Statutes
+    Part XV of ch. 468 on flsenate.gov: 2026 text of ss. 468.8311, 468.8313, 468.8314, 468.8316; 2025 text of ss.
+    468.8322, 468.831, 468.8315, 468.8319, whose 2026 pages could not be fetched; the checker found 468.8322 identical
+    in 2026 and no later amendment of the others; 2026 bills SB 360 and HB 65 died 3/13/2026 and are not mentioned).
+    Drafted by a separate agent. Checker fixes: 468.8314(4) keeps "any act that would constitute a violation of this
+    part or chapter 455" and "disciplinary proceedings have ended"; 468.831 exemptions keep "for hire" and the
+    government-employee condition; 468.8313(5) wording ("refuse to certify", "complete record of the evidence");
+    fingerprint routing (FDLE state, FBI national). No fees or insurance amounts. DBPR pages and FAC 61-30 not used.
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. Home inspector licensing (19) first (Florida, not yet
+  covered; Mississippi still held for the enacted SB 2788 text); then three 20-explainer topics with eCFR sources (CDL,
+  Drinking water operator, OSHA general industry safety), each from sections no guide, question set or post cites
+  (checked by script against the eCFR structure). 141.723 dropped (the 142.16 post already quotes the same 45-day
+  response), 141.171 dropped (avoiding filtration is in the filtration guide).
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-11-30 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from 2026-05-01) returned the two May
+  26, 2026 HFC documents.
+- Build: `npm run check` stopped once with the Next.js security upgrade recommendation, then passed on retry; `npm run
+format:check` passed. No upgrade was run.
+- Unreachable from the shell: flsenate.gov (403; read with WebFetch). The 2026 flsenate.gov pages for ss. 468.8315,
+  468.8319 and 468.831 could not be fetched with WebFetch either (permission not answered).
