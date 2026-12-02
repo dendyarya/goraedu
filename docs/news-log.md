@@ -2143,3 +2143,34 @@ format:check` passed. No upgrade was run.
   ran into the date box).
 - Unreachable from the shell: mhid.ms.gov, labor.maryland.gov and mgaleg.maryland.gov (proxy 403; read with WebFetch).
   The SB 2788 PDF fetch timed out on permission; its HTML version was used.
+
+## 2026-12-02 (third run, scheduled 6:40 p.m. ET, started 6:40 p.m. ET)
+
+- 8 posts were already out today, so this run had room for 2 explainers (min(4, 10 - 8)). It committed 0 rule changes
+  and 2 explainers (day total 10). **Not live yet:** Deploy run 46997716487 failed at "Security audit (fail on high or
+  critical)", the same dependency advisories as the two earlier runs today. No dependency change was made (outside this
+  run's scope); the posts go live with the first deploy after the owner fixes it.
+- Committed (each checked by a separate agent that re-fetched the eCFR text):
+  - `lt2-source-water-monitoring-sampling-schedule-location-reporting-141-702-141-706` (explainer, Drinking water
+    operator; eCFR 40 CFR 141.701 to 141.703, 141.705, 141.706, Title 40 up to date as of 2026-12-01; none of
+    141.702 to 141.706 was cited by any post or guide). Checker confirmed the quotes. Fixes: backwash recycle has no
+    State exception (summary); (b)(1) condition quoted in full; revised schedule goes to the State "for approval";
+    present tense for the initial round; 10 L item added to 141.706(e); title names the sections covered (141.704 not
+    covered, said in the intro).
+  - `private-motor-carrier-of-passengers-driver-qualification-exemptions-391-68-391-69` (explainer, CDL; eCFR 49 CFR
+    391.68, 391.69, 391.61, 391.11, 391.41, 391.45, 391.51, 391.23 and 390.5 definitions, Title 49 up to date as of
+    2026-12-01; 391.68 and 391.69 cited by no post or guide). Checker confirmed every quote. Fixes: "What does 391.68
+    not list?" instead of implying unlisted rules still apply; 391.31 sentence dropped; 391.69 relief tied to the
+    driver; "not for-hire" instead of "their own passengers"; Subpart C "driving record" scope; three sources added.
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. Topics at 22 explainers with one post today and eCFR
+  sources (Drinking water, CDL) picked; uncited sections found by script check of the eCFR structure. Candidates
+  dropped: 141.802 (aircraft, already covered), 141.723 (significant deficiencies covered), 141.88 (lead and copper
+  rule revisions, compliance dates not checked this run), 382.413 (overlaps 391.23 in the CDL guide), 383.72 (too thin;
+  refusal already in the guide).
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-12-02 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from 2026-05-01) returned the two May
+  26, 2026 HFC documents.
+- Build: `npm ci` needed; `npm run check` stopped once on the npm advisory lookup and passed on retry;
+  `npm run format:check` passed.
+- Unreachable: none (eCFR and the Federal Register API were reachable).
