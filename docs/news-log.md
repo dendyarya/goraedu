@@ -2070,3 +2070,40 @@ format:check` passed. No upgrade was run.
   26, 2026 HFC documents.
 - Build: `npm run check` stopped once on the npm advisory lookup and passed on retry; `npm run format:check` passed.
 - Unreachable: none (eCFR and the Federal Register API were reachable).
+
+## 2026-12-02 (first run, scheduled 5:40 a.m. ET, started 5:40 a.m. ET)
+
+- No posts were out today, so this run had room for 4 explainers. It committed 0 rule changes and 4 explainers (day
+  total 4). **Not live yet:** Deploy run 46865285485 failed at "Security audit (fail on high or critical)" again (same
+  dependency advisories as the 2026-12-01 runs). No dependency change was made (outside this run's scope); the posts go
+  live with the first deploy after the owner fixes it.
+- Committed (each drafted by a separate agent and checked by another agent that re-read the official text; eCFR texts
+  current to 2026-11-30):
+  - `school-bus-s-endorsement-cdl-requirements-383-123` (explainer, CDL; eCFR 49 CFR 383.123, 383.117, 383.93,
+    383.91; the cdl-standards study guide says it does not cover 383.115 to 383.123). Checker confirmed all 31 quotes.
+    Fixes: 383.93(a)(1) scope ("persons who operate or expect to operate", in addition to the subpart G tests); dropped
+    "narrow" before the 383.123(b) exception; CLP rider sentence now just points to the 383.25 post; alt text "checked".
+  - `osha-construction-hazardous-classified-locations-1926-407` (explainer, Electrician licensing; eCFR 29 CFR 1926.407
+    and 1926.449, source note 1986/1996; the construction electrical guide says it does not cover hazardous location
+    design rules; no post cited 1926.407). Checker confirmed all 27 quotes. Fixes: unsourced "state matter" opening
+    replaced; Class I Division 2 quoted with its full scope conditions; Class III "in quantities sufficient to produce
+    ignitible mixtures" quoted whole; "further conditions" wording corrected; summary "four provisions that modify" the
+    marking rule.
+  - `welding-transmission-pipeline-piping-systems-osha-1910-252-d` (explainer, Welding certification; eCFR 29 CFR
+    1910.252(d), cited by no post or guide). A first draft on 1910.252(c)(8) to (c)(13) was dropped because the
+    galvanized/lead/cadmium post already answers that question. Checker confirmed all 19 quotes. Fixes: dropped the
+    unsourced Part 1926 Subpart J reference; AWS "not a government agency"; "Three paragraphs of (d)(1)".
+  - `radionuclide-monitoring-frequency-community-water-systems-141-26` (explainer, Drinking water operator; eCFR 40 CFR
+    141.26, 141.66, 141.25; no post covered 141.26). Checker fixes: combined radium applies only to the six- and
+    three-year bands ((a)(3)(ii)-(iii)), the nine-year band lists radium-226 and radium-228 separately; (c)(1) and
+    (a)(3) quotes end where the source wording continues; (c)(3)(i) cited; beta screening test stated in full (running
+    annual average, 50 and 15 pCi/L); summary notes State-accepted historical data.
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. Six topics tied at 21 explainers; four with eCFR sources
+  picked (CDL, Electrician, Welding, Drinking water). Plumbing and Home inspector licensing left for later runs.
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-12-01 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from 2026-05-01) returned the two May
+  26, 2026 HFC documents.
+- Build: `npm ci` needed (node_modules missing); `npm run check` stopped once on the npm advisory lookup and passed on
+  retry; `npm run format:check` passed.
+- Unreachable: none (eCFR and the Federal Register API were reachable).
