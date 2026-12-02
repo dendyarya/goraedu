@@ -2107,3 +2107,39 @@ format:check` passed. No upgrade was run.
 - Build: `npm ci` needed (node_modules missing); `npm run check` stopped once on the npm advisory lookup and passed on
   retry; `npm run format:check` passed.
 - Unreachable: none (eCFR and the Federal Register API were reachable).
+
+## 2026-12-02 (second run, scheduled 12:40 p.m. ET, started 12:40 p.m. ET)
+
+- 4 posts were already out today, so this run had room for 4 explainers. It committed 0 rule changes and 4 explainers
+  (day total 8). **Not live yet:** Deploy run 46935057161 failed at "Security audit (fail on high or critical)" again
+  (same dependency advisories as the earlier runs; the scheduled Deploy run 46929033499 failed too). No dependency
+  change was made (outside this run's scope); the posts go live with the first deploy after the owner fixes it.
+- Committed (each drafted by a separate agent and checked by another agent that re-fetched the official text):
+  - `osha-steel-joist-erection-bridging-hoisting-cables-1926-757` (explainer, OSHA construction safety; eCFR 29 CFR
+    1926.757 and 1926.751, current to 2026-11-30; cited by no post or guide). Checker confirmed 30 quotes. Fixes:
+    bridging terminus wording moved to its own definition; (d)(4) "Steel members spanning over 144 feet"; (c)(4) and
+    (d)(5) added; (e)(5) cited through (e)(4)(vi).
+  - `osha-commercial-diving-dive-team-qualifications-1910-410` (explainer, OSHA general industry safety; eCFR 29 CFR
+    1910.401, 1910.402, 1910.410; no post or guide covered Subpart T). Checker confirmed 26 quotes. Fixes: list
+    punctuation moved outside quotes; "does not name a school" sentence narrowed (the CPR/first aid course is named).
+  - `maryland-journey-plumber-license-7500-hours-backflow-exam-renewal` (explainer, Plumbing licensing; Md. Code Bus.
+    Occ. & Prof. 12-302 and 12-308 on mgaleg.maryland.gov, Maryland Board of Plumbing pages on labor.maryland.gov).
+    Checker confirmed 17 quotes. Fixes: paragraph and source relying on the PSI candidate bulletin removed (vendor
+    document, not the Board's); license name quoted as the Board's requirements page shows it.
+  - `mississippi-home-inspector-license-60-hours-exam-insurance-20-hours-ce` (explainer, Home inspector licensing;
+    mhid.ms.gov pages and SB 2788 (2024, As Sent to Governor) on billstatus.ls.state.ms.us, the law the Division links).
+    The draft quoted an "As Passed the House" copy of HB 1324 posted on mhid.ms.gov; the checker replaced every
+    section quote with the SB 2788 text and dropped that source. Checker confirmed 25 quotes. Other fixes:
+    capitalization, (2)(c)-(f) cites, records-to-Division claim removed, fingerprint card credited to the instructions.
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. Plumbing and Home inspector licensing (21 each, none today)
+  first, then OSHA construction and OSHA general industry safety (22 each, none today), from 1926/1910 sections no
+  post or guide cites (script check of the eCFR structure).
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-12-02 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from 2026-05-01) returned the two May
+  26, 2026 HFC documents.
+- Build: `npm ci` needed; `npm run check` stopped once on the npm advisory lookup (Next.js security upgrade reminder,
+  not run: outside this run's scope) and passed on retry; `npm run format:check` passed. Two cards regenerated (title
+  ran into the date box).
+- Unreachable from the shell: mhid.ms.gov, labor.maryland.gov and mgaleg.maryland.gov (proxy 403; read with WebFetch).
+  The SB 2788 PDF fetch timed out on permission; its HTML version was used.
