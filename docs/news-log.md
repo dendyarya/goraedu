@@ -2174,3 +2174,45 @@ format:check` passed. No upgrade was run.
 - Build: `npm ci` needed; `npm run check` stopped once on the npm advisory lookup and passed on retry;
   `npm run format:check` passed.
 - Unreachable: none (eCFR and the Federal Register API were reachable).
+
+## 2026-12-03 (first run, scheduled 5:40 a.m. ET, started 5:40 a.m. ET)
+
+- No posts were out today, so this run had room for 3 or 4 explainers. It committed 0 rule changes and 4 explainers (day
+  total 4). **Not live yet:** Deploy run 47090951484 failed at "Security audit (fail on high or critical)", the same
+  advisories as every run since 2026-12-01 (critical `cross-spawn` GHSA-ghv9-86vm-4v8m via eslint, plus Next.js
+  16.0.0 - 16.4.4 advisories; the fix offered is next@16.5.0). No dependency change was made (outside this run's
+  scope); the posts go live with the first deploy after the owner fixes it.
+- Committed (each drafted by a separate agent and checked by another agent that re-fetched the official text):
+  - `welding-fume-hood-airflow-100-feet-per-minute-osha-1910-252-c-3` (explainer, Welding certification; eCFR 29 CFR
+    1910.252(c)(3) and 1926.353, Title 29 up to date as of 2026-12-01; the general industry guide marks the (c)(3) hood
+    table "not covered in detail" and no post covered it). Checker confirmed 17 quotes and the table. Fixes: (c)(2)(ii)
+    quote no longer drops the MSHA/NIOSH respirator approval condition; (c)(2)(i) conditions given in full; (c)(6)(ii)
+    "base or filler metals", (c)(9)(ii) "welding (brazing)"; a period moved outside a quote that continues.
+  - `north-dakota-journeyman-electrician-license-8000-hours-exam-8-hours-ce` (explainer, Electrician licensing;
+    N.D.C.C. ch. 43-09 and N.D. Admin. Code ch. 24.1-03-01 and 24.1-04-01 on ndlegis.gov; the Board's own site is not
+    .gov and was not used). Checker confirmed 39 quotes. Fixes: several quotes that stopped mid-sentence extended or
+    closed earlier; dropped conditions restored ("or the equivalent of two years", "or as otherwise prescribed by the
+    board", "in an area where electrical construction work is done"); summary says "apprentice training"; the statute's
+    "each biennium" CE wording and the rule's undated 8 hours are reported side by side, not reconciled.
+  - `vermont-journeyman-plumber-license-apprenticeship-exam-8-hours-ce` (explainer, Plumbing licensing; 26 V.S.A.
+    §§ 2192 to 2195 on legislature.vermont.gov, Vermont Plumbing Rules and the Division of Fire Safety licensing page on
+    firesafety.vermont.gov). Checker confirmed 33 quotes. Fixes: energy module is required by "the Commissioner" (not
+    the Board); reinstatement within 90 days needs a reinstatement fee too (no amount given).
+  - `arkansas-home-inspector-registration-80-hours-two-exams-insurance-14-hours-ce` (explainer, Home inspector licensing;
+    labor.arkansas.gov Board pages, the Board's posted rules (May 2025) and statutes (2023), HB1625 / Act 974 of 2025 on
+    arkleg.state.ar.us). Checker confirmed 34 quotes. Fixes: "registered rather than licensed" replaced by the
+    statute's "Arkansas Home Inspectors Registration Act" wording (Act 974's title says "licensed"); the older
+    "general liability insurance" copies described accurately; Act 974 used (the Board's page says "Act 947"); cite
+    § 200-103(d). Insurance minimum, fees and exam providers left out. Card title shortened (ran into the date box).
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. The four topics at 22 explainers (Electrician, Home
+  inspector, Plumbing licensing, Welding certification), none yet today, picked; new states (North Dakota, Arkansas,
+  Vermont) and an uncited 1910.252 paragraph.
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-12-02 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from 2026-05-01) returned the two May
+  26, 2026 HFC documents.
+- Build: `npm ci` needed; `npm run check` stopped once on the npm advisory lookup and passed on retry;
+  `npm run format:check` passed.
+- Unreachable from the shell: ndlegis.gov, legislature.vermont.gov, firesafety.vermont.gov, labor.arkansas.gov and
+  arkleg.state.ar.us (proxy 403; read with WebFetch, which returns short excerpts only). eCFR and the Federal Register
+  API were reachable.
