@@ -2251,3 +2251,33 @@ format:check` passed. No upgrade was run.
 - Build: `npm ci` needed; `npm run check` stopped once on the npm advisory lookup and passed on retry;
   `npm run format:check` passed.
 - Unreachable: none (eCFR and the Federal Register API were reachable).
+
+## 2026-12-03 (third run, scheduled 6:40 p.m. ET, started 6:39 p.m. ET)
+
+- 8 posts were already out today, so this run had room for 2 explainers (min(4, 10 - 8)). It committed 0 rule changes
+  and 2 explainers (day total 10) in 86b8825. **Not live yet:** Deploy run 47231093573 failed at "Security audit (fail
+  on high or critical)", the same failure as every run since 2026-12-01 (`npm audit --audit-level=high`: 1 critical,
+  cross-spawn 7.0.0 - 7.0.6; 8 moderate, including typescript-eslint <=8.72.2). No dependency change was made (outside
+  this run's scope); the posts go live with the first deploy after the owner fixes it.
+- Committed (each checked by a separate agent that did not write it):
+  - `osha-construction-wet-corrosive-hot-locations-electrical-equipment-1926-432-1926-431` (explainer, Electrician
+    licensing; eCFR 29 CFR 1926.432, 1926.431, 1926.400, 1926.449; Title 29 up to date as of 2026-12-02; neither 1926.431
+    nor 1926.432 was cited anywhere on the site). Checker re-fetched the eCFR text and confirmed every quote; only
+    finding was the missing card image (made afterwards).
+  - `louisiana-journeyman-plumber-license-8000-hours-exam-3-5-hours-cpe` (explainer, Plumbing licensing; R.S. 37:1367
+    and 37:1368 on legis.la.gov, LAC 46:LV (Office of the State Register, March 2025 edition) on doa.louisiana.gov). The
+    State Plumbing Board's own site is not on a .gov domain, so it was not used. Drafted by one agent, checked by
+    another that re-read all three sources with WebFetch. Fixes: the "4 and one half hours" quote is credited to
+    §1001.A.6 only (§1002.A.5 spells it "four and one half"); missing blank line before a heading. Fee amounts left out
+    (fees are mentioned only as "fees established by the board" and a "special revival fee").
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. Welding certification (23) skipped this run: every
+  paragraph of 1910 Subpart Q and 1926 Subpart J that could carry a new question is already covered by a post or the
+  welding study guides. Electrician licensing and Plumbing licensing (23 each, one post today) picked.
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-12-03 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from 2026-05-01) returned the two May
+  26, 2026 HFC documents.
+- Build: `npm ci` needed; `npm run check` stopped once on the npm advisory lookup and passed on retry;
+  `npm run format:check` passed.
+- Unreachable from the shell: legis.la.gov and doa.louisiana.gov (proxy 403; read with WebFetch, which returns short
+  excerpts only). eCFR and the Federal Register API were reachable.
