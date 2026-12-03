@@ -2216,3 +2216,38 @@ format:check` passed. No upgrade was run.
 - Unreachable from the shell: ndlegis.gov, legislature.vermont.gov, firesafety.vermont.gov, labor.arkansas.gov and
   arkleg.state.ar.us (proxy 403; read with WebFetch, which returns short excerpts only). eCFR and the Federal Register
   API were reachable.
+
+## 2026-12-03 (second run, scheduled 12:40 p.m. ET, started 12:39 p.m. ET)
+
+- 4 posts were already out today, so this run had room for 4 explainers (min(4, 10 - 4)). It committed 0 rule changes
+  and 4 explainers (day total 8). **Not live yet:** Deploy run 47167091095 failed at "Security audit (fail on high or
+  critical)", the same advisories as every run since 2026-12-01. No dependency change was made (outside this run's
+  scope); the posts go live with the first deploy after the owner fixes it.
+- Committed (each drafted by a separate agent and checked by another agent that re-fetched the eCFR text; Titles 29,
+  40 and 49 up to date as of 2026-12-01; none of the main sections was cited by any post, guide or question file):
+  - `cdl-entry-level-driver-training-provider-facilities-vehicles-380-709-380-711` (explainer, CDL; eCFR 49 CFR
+    380.700, 380.703, 380.709, 380.711, 380.725, 380.605, 383.91). Checker confirmed every quote. Fixes: the 380.605
+    definitions apply to subpart F only, so they are no longer used to define "group" in 380.711 (383.91 cited
+    directly, saying subpart G has no definitions section); summary keeps that records are "generally" kept three years
+    (380.725(c) "unless" clause).
+  - `lt2-significant-change-disinfection-practice-profile-benchmark-141-708-141-709` (explainer, Drinking water
+    operator; eCFR 40 CFR 141.700, 141.708, 141.709). Checker confirmed 33 quotes and the notice-not-approval reading of
+    141.708(a); no changes.
+  - `osha-construction-confined-space-training-records-1926-1207` (explainer, OSHA construction safety; eCFR 29 CFR
+    1926.1207 and 1926.1202). Checker confirmed 13 quotes. Fixes: summary keeps the (b)(4) "hazard ... not previously
+    been trained" condition and the (b)(5) deviation trigger; first assignment is initial training, not retraining;
+    closing sentence on other Subpart AA duties rests on the cited 1202 attendant definition.
+  - `osha-spray-booth-requirements-flammable-finishes-ventilation-1910-107` (explainer, OSHA general industry safety;
+    eCFR 29 CFR 1910.107(a), (b), (d)). Checker confirmed 28 quotes and every number. Fixes: punctuation moved outside
+    four quotes that continue in the source; "listed protection" replaced by the (d)(7)(ii) wording; summary keeps the
+    electrostatic "or more" condition, the aluminum exception and the shared exhaust for small cabinet booths.
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. The four 23-explainer topics with no post today (CDL,
+  Drinking water operator, OSHA construction safety, OSHA general industry safety) picked; uncited sections found by a
+  script check of the eCFR structure against content/, lib/ and app/.
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-12-03 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from 2026-05-01) returned the two May
+  26, 2026 HFC documents.
+- Build: `npm ci` needed; `npm run check` stopped once on the npm advisory lookup and passed on retry;
+  `npm run format:check` passed.
+- Unreachable: none (eCFR and the Federal Register API were reachable).
