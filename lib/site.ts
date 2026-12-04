@@ -18,7 +18,7 @@ export const SITE = {
   adsenseClient: "ca-pub-4200874706118535" as string,
   // Responsive display ad unit placed by hand between sections of study guides and after news articles (never inside a
   // practice test, its answers or a tool). Public by design. Empty = no manual slots render; Auto ads still run.
-  adsenseSlotInline: "" as string,
+  adsenseSlotInline: "3112856177" as string,
   contactEmail: "contact@goraedu.com",
   independence:
     "Independent. Not affiliated with or endorsed by any government agency or certifying organization. Certification names are used only to identify each exam.",
