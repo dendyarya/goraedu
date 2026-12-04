@@ -31,14 +31,14 @@ type Cert = {
 const CERTS: Cert[] = [
   {
     name: "EPA Section 608",
-    work: "Maintaining, servicing, repairing or disposing of stationary refrigeration and air-conditioning appliances",
+    work: "Maintaining, servicing, repairing or disposing of appliances containing refrigerant, such as air conditioners, refrigerators, chillers and freezers (MVACs serviced for consideration fall under Section 609, and disposing of small appliances, MVACs and MVAC-like appliances needs no certification)",
     certifies: "An EPA-approved technician certification program (exam)",
     rule: "40 CFR 82.161",
     href: "/epa-608/",
     cluster: "epa-608",
     facts: [
       {
-        text: "Anyone who could reasonably be expected to open the refrigerant circuit while maintaining, servicing, repairing or disposing of appliances with a covered refrigerant must pass a certification exam from an approved program.",
+        text: "Anyone who could reasonably be expected to open the refrigerant circuit while maintaining, servicing, repairing or disposing of appliances with a covered refrigerant must pass a certification exam from an approved program, with the certification types and exceptions that paragraph lists.",
         quote:
           "Any person who could be reasonably expected to violate the integrity of the refrigerant circuit during the maintenance, service, repair, or disposal of appliances (as follows in this paragraph) containing a class I or class II refrigerant or a non-exempt substitute refrigerant must pass a certification exam offered by an approved technician certification program.",
         cite: "40 CFR 82.161(a)(1)",
@@ -48,7 +48,7 @@ const CERTS: Cert[] = [
   },
   {
     name: "EPA Section 609",
-    work: "Servicing motor vehicle air conditioners (MVAC) for consideration, and MVAC-like appliances",
+    work: "Repairing or servicing motor vehicle air conditioners (MVACs) for consideration, and MVAC-like appliances, when the service involves the refrigerant",
     certifies: "A technician training and certification program approved by EPA",
     rule: "40 CFR 82.34 and 82.40",
     href: "/epa-609/",
@@ -65,9 +65,9 @@ const CERTS: Cert[] = [
   },
   {
     name: "EPA Lead RRP",
-    work: "Renovation, repair and painting for pay in pre-1978 homes and child-occupied facilities",
+    work: "Renovations for compensation that disturb painted surfaces in target housing (housing built before 1978, with stated exceptions) and child-occupied facilities",
     certifies:
-      "EPA certifies the firm; the renovator takes an EPA-accredited course (or a State or Tribal program EPA authorized)",
+      "EPA certifies the firm (where no EPA-authorized State or Tribal renovation program applies); the renovator completes a course accredited by EPA or an EPA-authorized State or Tribal program",
     rule: "40 CFR 745 Subpart E",
     href: "/lead-rrp/",
     cluster: "lead-rrp",
@@ -91,7 +91,8 @@ const CERTS: Cert[] = [
   {
     name: "Pesticide applicator",
     work: "Using or supervising the use of restricted use pesticides",
-    certifies: "A State, Tribe or Federal agency under a certification plan EPA approved",
+    certifies:
+      "EPA, or a State, Tribal or Federal agency that issues certifications under a certification plan EPA approved",
     rule: "40 CFR Part 171",
     href: "/pesticide-applicator/",
     cluster: "pesticide-applicator",
