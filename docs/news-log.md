@@ -2367,3 +2367,34 @@ format:check` passed. No upgrade was run.
 - Unreachable: mca.legmt.gov and rules.mt.gov (WebFetch permission timed out); legislature.vermont.gov,
   firesafety.vermont.gov, boards.bsd.dli.mt.gov and aws.org refuse the shell (read with WebFetch). eCFR and the Federal
   Register API were reachable.
+
+## 2026-12-04 (third run, scheduled 6:40 p.m. ET, started 6:39 p.m. ET)
+
+- 8 posts were already out today, so this run had room for 2 explainers (`min(4, 10 - 8)`). It committed 0 rule changes
+  and 2 explainers (day total 10) in 8e38ff3. Deploy run 47449611694 succeeded.
+- Committed (each drafted by one agent and checked by a separate agent that re-fetched the sources):
+  - `ohio-home-inspector-license-80-hours-exam-10-parallel-inspections-14-hours-ce` (explainer, Home inspector
+    licensing; Ohio Revised Code §§ 4764.02, 4764.07, 4764.08, 4764.09, 4764.11, 4764.99 and OAC 1301:17-1-07, -10, -13,
+    -14, -15 on codes.ohio.gov; Ohio Home Inspector Board page on com.ohio.gov). Checker confirmed every quote but one.
+    Fixes: 1301:17-1-15 quote corrected to the verbatim (A)(3) text, including the board-approved instructor
+    alternative; report review cited to 1301:17-1-14(A)(3); summary keeps "or equivalent experience as determined by the
+    board" and "work in the home inspection field"; "Yes, if you are paid" now says "for compensation or other valuable
+    consideration" with the parallel-inspection and § 4764.03 exceptions; § 4764.07(E) proof of good-standing
+    licensure added; CE carry-over quote now keeps "during the three-year reporting period". Fees and insurance minimums
+    left out; exam provider and passing score not stated by the sources read.
+  - `aws-accredited-test-facility-atf-accreditation-audit-renewal` (explainer, Welding certification; aws.org ATF
+    page, AWS's own program; post says AWS is a private body). Checker confirmed all 29 quotes. Fixes: opening sentence
+    reworded to the page's "test and qualify welders" wording; curly apostrophe in "certificate’s"; renewal certificate
+    step now quotes the page (mailed after the invoice is paid); QC47:2016-AMD3 tied to initial accreditation (renewal
+    and recertification document lists link AMD2). No fees; the page's Q1 2027 transition date left out (future date).
+- Topic choice: the two topics with the fewest explainers that still have open questions (Home inspector licensing and
+  Welding certification, 24 each, one post each today; Ohio not yet covered, ATF accreditation from the facility side
+  not yet covered). Wastewater operator, EPA 609, FAA Part 107, Forklift operator, EPA 608 and Solar PV skipped for the
+  reasons in earlier runs.
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-12-04 or later; the December 4
+  issue was indexed, 112 documents) for every CFR part in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity
+  check (40 CFR 84 from 2026-05-01) returned the two May 26, 2026 HFC documents.
+- Build: `npm ci` needed; `npm run check` and `npm run format:check` passed.
+- Unreachable from the shell: codes.ohio.gov (403) and aws.org (read with WebFetch). The main com.ohio.gov Home
+  Inspectors page and its Approved Qualifying Education Providers page failed in WebFetch, so the post rests on the
+  statute, the rules and the Board page. eCFR and the Federal Register API were reachable.
