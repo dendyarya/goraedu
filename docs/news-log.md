@@ -2327,3 +2327,43 @@ format:check` passed. No upgrade was run.
 - Build: `npm ci` needed; `npm run check` and `npm run format:check` passed.
 - Unreachable from the shell: delcode.delaware.gov and archive.regulations.delaware.gov (read with WebFetch; the full
   chapter index page timed out, so only Subchapter II was used). eCFR and the Federal Register API were reachable.
+
+## 2026-12-04 (second run, scheduled 12:40 p.m. ET, started 12:39 p.m. ET)
+
+- 4 posts were already out today, so this run had room for 4 explainers. It committed 0 rule changes and 4 explainers
+  (day total 8) in 1c5d091. Deploy run 47392845527 succeeded, so this run's posts and the first run's 4 posts are live
+  (the "Security audit" step no longer fails).
+- Committed (each drafted by one agent and checked by a separate agent that re-fetched the sources):
+  - `osha-construction-jacks-rated-capacity-blocking-inspection-1926-305` (explainer, OSHA construction safety; eCFR 29
+    CFR 1926.305, 1926.300; Title 29 up to date as of 2026-12-02; 1926.305 was cited nowhere on the site). Checker
+    confirmed every quote. Fixes: scope sentence no longer says all (d)(1) rules say "all jacks" or "each jack" (only
+    (a), (d)(1)(iii) and (iv) do; (d)(1)(ii) is limited to hydraulic jacks exposed to freezing); summary keeps
+    "otherwise secured".
+  - `vermont-journeyman-electrician-license-apprenticeship-or-12000-hours-15-hours-ce` (explainer, Electrician
+    licensing; 26 V.S.A. §§ 903, 905, 908 on legislature.vermont.gov; Division of Fire Safety application instructions
+    on firesafety.vermont.gov). Checker confirmed every quote. Fixes: summary keeps the "within the past 2 years" and
+    New Hampshire/Maine conditions; curly apostrophes as in the statute; renewal module cited to § 905(g)(1)(B). Fee
+    left out. Montana was tried first and dropped (current statute page on mca.legmt.gov unreadable; Board booklet dated
+    2024 with a 2025 proposed CE rule change).
+  - `montana-journeyman-plumber-license-5-years-iapmo-exam-4-hours-ce` (explainer, Plumbing licensing; Montana Board of
+    Plumbers pages on boards.bsd.dli.mt.gov: Plumber Journeyman, FAQ, Exam Information, Renewal Process, Continuing
+    Education, and the 6/12/2018 application checklist). Fixes: the two facts that rested only on the Department's 2019
+    copy of MCA 37-69-304 (work only in a master plumber's employment; written exam wording) were removed with that
+    source, because the current official statute (mca.legmt.gov) and the ARM rules (rules.mt.gov) could not be read;
+    reciprocity now keeps the "apply by reciprocity" and practical-exam conditions. Fees left out (FY 2026 abatement
+    not mentioned).
+  - `aws-certified-welding-fabricator-cwf-facility-accreditation-audit-renewal` (explainer, Welding certification;
+    aws.org CWF facility accreditation page, AWS's own program; post says AWS is a private body). Checker confirmed the
+    quotes. Fixes: unsourced comparison with Certified Welder/CWI removed; code identification placed in the Quality
+    Manual as the page says; pending result now includes the follow-up inspection. No fees.
+- Topic choice: one post each on the four topics with the fewest explainers that still have open questions (Welding
+  certification 23; Electrician licensing, Plumbing licensing and OSHA construction safety 24). Home inspector licensing
+  (24) already had a post today. Wastewater operator, EPA 609, FAA Part 107, Forklift operator, EPA 608 and Solar PV
+  skipped for the reasons in earlier runs.
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-12-04 or later; the December 4
+  issue was indexed, 112 documents) for every CFR part in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity
+  check (40 CFR 84 from 2026-05-01) returned the two May 26, 2026 HFC documents.
+- Build: `npm run check` and `npm run format:check` passed.
+- Unreachable: mca.legmt.gov and rules.mt.gov (WebFetch permission timed out); legislature.vermont.gov,
+  firesafety.vermont.gov, boards.bsd.dli.mt.gov and aws.org refuse the shell (read with WebFetch). eCFR and the Federal
+  Register API were reachable.
