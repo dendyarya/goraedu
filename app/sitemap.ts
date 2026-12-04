@@ -27,6 +27,7 @@ const PATHS = [
   "/faa-amt/",
   "/asbestos/",
   "/pesticide-applicator/",
+  "/epa-certification/",
   "/industrial-radiography/",
   "/home-inspector/",
   "/electrician/",

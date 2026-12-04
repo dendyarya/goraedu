@@ -4,6 +4,7 @@ kind: explainer
 topic: "OSHA construction safety"
 summary: "OSHA's construction rule 29 CFR 1926.250 sets the general requirements for storing material: tiered material must be secured against sliding, falling or collapse, floor load limits must be posted in most storage areas, material inside buildings under construction must stay 6 feet from hoistways and inside floor openings, brick stacks may not exceed 7 feet, block stacks over 6 feet must be tapered, and lumber piles are limited to 20 feet (16 feet for lumber handled manually)."
 published: 2026-11-24
+updated: 2026-12-04
 image:
   src: /news/osha-construction-material-storage-stacking-limits-1926-250.png
   alt: "Card reading OSHA construction safety, Explainer: How high can you stack brick, block and lumber? 29 CFR 1926.250. eCFR, Nov 24, 2026"
@@ -13,6 +14,9 @@ sources:
   - title: "eCFR: 29 CFR 1926.250, General requirements for storage"
     url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-H/section-1926.250"
     checked: 2026-11-24
+  - title: "eCFR: 29 CFR 1926.252, Disposal of waste materials"
+    url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-H/section-1926.252"
+    checked: 2026-12-04
 ---
 
 Stacks of brick, block, bagged material and lumber are on almost every construction site. OSHA's construction rules
@@ -88,6 +92,22 @@ of supplies needed for immediate operations."
 1926.250(b)(2) states: "Each employee required to work on stored material in silos, hoppers, tanks, and similar storage
 areas shall be equipped with personal fall arrest equipment meeting the requirements of subpart M of this part."
 
+## What about dropping debris from a building?
+
+That is a separate section, 29 CFR 1926.252, "Disposal of waste materials" (added to this explainer on December 4, 2026;
+eCFR text current to December 2, 2026).
+
+- **Drops of more than 20 feet outside the building:** 1926.252(a) states: "Whenever materials are dropped more than 20
+  feet to any point lying outside the exterior walls of the building, an enclosed chute of wood, or equivalent
+  material, shall be used." It defines the chute: "an enclosed chute is a slide, closed in on all sides, through which
+  material is moved from a high place to a lower one."
+- **Drops through floor holes without a chute:** under 1926.252(b), "the area onto which the material is dropped shall
+  be completely enclosed with barricades not less than 42 inches high and not less than 6 feet back from the projected
+  edge of the opening above." Warning signs must be posted at each level, and "Removal shall not be permitted in this
+  lower area until debris handling ceases above."
+- **Housekeeping:** 1926.252(c) states: "All scrap lumber, waste material, and rubbish shall be removed from the
+  immediate work area as the work progresses."
+
 ## What else does 1926.250 cover?
 
 - **Aisles:** 1926.250(a)(3) requires that "Aisles and passageways shall be kept clear to provide for the free and safe
@@ -107,7 +127,9 @@ The numbers to know from 1926.250 are: 6 feet from hoistways and inside floor op
 that does not extend above the top of the stored material; brick stacks no more than 7 feet, with loose stacks tapered
 back 2 inches per foot above 4 feet; block tapered back one-half block per tier above 6 feet; bags stepped back and
 cross-keyed at least every 10 bags high; and lumber piles no higher than 20 feet, or 16 feet for lumber handled
-manually. Floor load limits are posted in pounds per square foot, with the exceptions stated in (a)(2)(ii).
+manually. Floor load limits are posted in pounds per square foot, with the exceptions stated in (a)(2)(ii). For debris,
+1926.252 adds an enclosed chute for drops of more than 20 feet outside the exterior walls, and barricades at least 42 inches high, set at
+least 6 feet back where debris drops through floor holes without a chute.
 
 None of our OSHA construction study guides covers 1926.250. For the general site rules that apply alongside it, see the
 [OSHA general safety study guide](/osha/general-safety/study-guide/) and

@@ -17,6 +17,8 @@ export type Hub = {
   sets: HubSetRef[];
   tools: string[];
   facts: HubFact[];
+  /** News topic whose posts (State licensing explainers, rule changes) are listed on the hub. */
+  newsTopic?: string;
   checked: string;
 };
 
@@ -63,6 +65,7 @@ export const HUBS: Hub[] = [
         cluster: "osha",
       },
     ],
+    newsTopic: "Electrician licensing",
     checked: "2026-11-15",
   },
   {
@@ -102,6 +105,7 @@ export const HUBS: Hub[] = [
         cluster: "osha",
       },
     ],
+    newsTopic: "Welding certification",
     checked: "2026-11-15",
   },
   {
@@ -132,6 +136,7 @@ export const HUBS: Hub[] = [
         cluster: "osha",
       },
     ],
+    newsTopic: "Solar PV certification",
     checked: "2026-11-15",
   },
   {
@@ -177,6 +182,7 @@ export const HUBS: Hub[] = [
         cluster: "osha",
       },
     ],
+    newsTopic: "Plumbing licensing",
     checked: "2026-11-15",
   },
 ];

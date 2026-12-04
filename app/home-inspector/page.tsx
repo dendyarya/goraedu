@@ -5,7 +5,7 @@ import PageShell from "@/components/PageShell";
 import SourceList, { type Source } from "@/components/SourceList";
 import TradeIcon from "@/components/TradeIcon";
 import { assertQuotes, getAllGuides } from "@/lib/guides";
-import { formatDate } from "@/lib/news";
+import { formatDate, getAllNews } from "@/lib/news";
 import { OSHA_CLUSTERS } from "@/lib/osha";
 import { getAllSets } from "@/lib/questions";
 import { TOOLS } from "@/lib/tools";
@@ -84,6 +84,9 @@ const SOURCES: Source[] = [
 ];
 
 export default function HomeInspectorPage() {
+  const stateNews = getAllNews()
+    .filter((p) => p.topic === "Home inspector licensing")
+    .sort((a, b) => a.title.localeCompare(b.title));
   const c = OSHA_CLUSTERS["home-inspector"];
   const sets = getAllSets().filter((s) => s.cluster === c.id);
   const guides = getAllGuides().filter((g) => g.cluster === c.id);
@@ -141,6 +144,25 @@ export default function HomeInspectorPage() {
               ))}
             </ul>
           </section>
+
+          {stateNews.length ? (
+            <section className="mt-12">
+              <h2 className="text-[1.75rem] font-bold">State home inspector licensing explainers</h2>
+              <p className="mt-2 text-[0.9375rem] text-muted">
+                Our news posts on State home inspector licensing, each built from the State&apos;s own pages. Rules
+                change, so check the date on each post and confirm with the State.
+              </p>
+              <ul className="mt-5 space-y-2">
+                {stateNews.map((p) => (
+                  <li key={p.slug}>
+                    <Link href={`/news/${p.slug}/`} className="text-low underline">
+                      {p.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
 
           <div className="mt-12">
             <SourceList

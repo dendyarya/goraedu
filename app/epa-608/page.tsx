@@ -97,6 +97,13 @@ export default function Epa608Page() {
       }
     >
       <CoverageBox cluster="epa-608" />
+      <p className="mt-6 text-[0.9375rem]">
+        Not sure which EPA certification you need?{" "}
+        <Link href="/epa-certification/" className="font-semibold text-low underline">
+          Compare Section 608, Section 609, Lead RRP and pesticide applicator
+        </Link>
+        .
+      </p>
       <div className="grid gap-12 lg:grid-cols-[1fr_20rem]">
         <div className="max-w-[68ch]">
           <section>

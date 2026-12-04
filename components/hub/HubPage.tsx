@@ -3,7 +3,7 @@ import PageShell from "@/components/PageShell";
 import TradeIcon from "@/components/TradeIcon";
 import { assertQuotes, getAllGuides } from "@/lib/guides";
 import type { Hub } from "@/lib/hubs";
-import { formatDate } from "@/lib/news";
+import { formatDate, getAllNews } from "@/lib/news";
 import { OSHA_CLUSTERS, type OshaClusterId } from "@/lib/osha";
 import { getAllSets } from "@/lib/questions";
 import { TOOLS } from "@/lib/tools";
@@ -24,6 +24,11 @@ export default function HubPage({ hub }: { hub: Hub }) {
     const name = c?.sets.find((s) => s.slug === r.slug)?.name ?? set.title;
     return { ...r, set, guide, name, label: c?.label ?? r.cluster };
   });
+  const news = hub.newsTopic
+    ? getAllNews()
+        .filter((p) => p.topic === hub.newsTopic)
+        .sort((a, b) => a.title.localeCompare(b.title))
+    : [];
   const tools = hub.tools.map((slug) => {
     const t = TOOLS.find((x) => x.slug === slug);
     if (!t) throw new Error(`hub ${hub.id}: tool ${slug} not found`);
@@ -99,6 +104,24 @@ export default function HubPage({ hub }: { hub: Hub }) {
               ))}
             </ul>
           </section>
+          {news.length ? (
+            <section className="mt-12">
+              <h2 className="text-[1.75rem] font-bold">State licensing and rule explainers</h2>
+              <p className="mt-2 text-[0.9375rem] text-muted">
+                Our news posts on this trade, each built from the State board&apos;s or agency&apos;s own pages. Rules
+                change, so check the date on each post and confirm with the official source.
+              </p>
+              <ul className="mt-5 space-y-2">
+                {news.map((p) => (
+                  <li key={p.slug}>
+                    <Link href={`/news/${p.slug}/`} className="text-low underline">
+                      {p.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
           <p className="mt-12 text-[0.9375rem] text-muted">
             Found an error? See our{" "}
             <Link href="/contact/" className="text-low underline">
