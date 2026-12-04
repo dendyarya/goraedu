@@ -194,3 +194,8 @@ a {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* A manual AdSense slot that Google leaves unfilled collapses, so no empty labeled box stays on the page. */
+.ad-slot:has(ins[data-ad-status="unfilled"]) {
+  display: none;
+}

@@ -1,3 +1,5 @@
+import { Fragment } from "react";
+import AdSlot from "@/components/AdSlot";
 import SourceList, { type Source } from "@/components/SourceList";
 import type { Guide, GuidePoint } from "@/lib/guides";
 
@@ -56,36 +58,39 @@ export default function GuideBody({
       </nav>
 
       <div className="min-w-0 max-w-[70ch]">
-        {g.topics.map((t) => (
-          <section key={t.id} id={t.id} className="scroll-mt-6 border-b border-line pb-10 pt-2 [&+section]:pt-10">
-            <h2 className="text-[1.625rem] font-bold">{t.name}</h2>
-            {t.points.length > 0 ? (
-              <ul className="mt-5 space-y-6">
-                {t.points.map((p, i) => (
-                  <li key={i} className="border-l-[3px] border-low pl-4">
-                    <p className="text-[1.0625rem]">{p.text}</p>
-                    {p.quote ? (
-                      <blockquote className="mt-2 text-[0.9375rem] text-muted">&ldquo;{p.quote}&rdquo;</blockquote>
-                    ) : null}
-                    <p className="mt-1.5 text-[0.9375rem]">
-                      <a href={p.source.url} className="text-low underline" rel="noopener">
-                        {shortSource(p)}
-                      </a>
-                    </p>
-                  </li>
-                ))}
-              </ul>
-            ) : null}
-            {t.notCovered ? (
-              <div className="mt-6 rounded-2xl border border-hose/60 bg-hose-soft p-4 text-[0.9375rem]">
-                <p className="font-semibold text-hose-ink">Not covered here</p>
-                <p className="mt-1">
-                  {t.notCovered} We only write what an official source states, so study these parts with your certifying
-                  program&apos;s materials.
-                </p>
-              </div>
-            ) : null}
-          </section>
+        {g.topics.map((t, ti) => (
+          <Fragment key={t.id}>
+            {ti === 2 || ti === 5 ? <AdSlot /> : null}
+            <section id={t.id} className="scroll-mt-6 border-b border-line pb-10 pt-2 [&+section]:pt-10">
+              <h2 className="text-[1.625rem] font-bold">{t.name}</h2>
+              {t.points.length > 0 ? (
+                <ul className="mt-5 space-y-6">
+                  {t.points.map((p, i) => (
+                    <li key={i} className="border-l-[3px] border-low pl-4">
+                      <p className="text-[1.0625rem]">{p.text}</p>
+                      {p.quote ? (
+                        <blockquote className="mt-2 text-[0.9375rem] text-muted">&ldquo;{p.quote}&rdquo;</blockquote>
+                      ) : null}
+                      <p className="mt-1.5 text-[0.9375rem]">
+                        <a href={p.source.url} className="text-low underline" rel="noopener">
+                          {shortSource(p)}
+                        </a>
+                      </p>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+              {t.notCovered ? (
+                <div className="mt-6 rounded-2xl border border-hose/60 bg-hose-soft p-4 text-[0.9375rem]">
+                  <p className="font-semibold text-hose-ink">Not covered here</p>
+                  <p className="mt-1">
+                    {t.notCovered} We only write what an official source states, so study these parts with your
+                    certifying program&apos;s materials.
+                  </p>
+                </div>
+              ) : null}
+            </section>
+          </Fragment>
         ))}
 
         <div className="mt-12">

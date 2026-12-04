@@ -1,3 +1,4 @@
+import AdSlot from "@/components/AdSlot";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -95,6 +96,9 @@ export default async function NewsPostPage({ params }: Props) {
       <article className="prose-page">
         <ReactMarkdown remarkPlugins={[remarkGfm]}>{post.body}</ReactMarkdown>
       </article>
+      <div className="max-w-[68ch]">
+        <AdSlot />
+      </div>
       <section className="mt-12 max-w-[68ch] rounded-[1.75rem] border border-line bg-panel p-6">
         <h2 className="text-[1.25rem] font-bold">Sources</h2>
         <ul className="mt-3 space-y-3 text-[0.9375rem]">

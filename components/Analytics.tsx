@@ -9,7 +9,7 @@ export default function Analytics() {
   const id = SITE.gtmId;
   if (!SITE.indexable || !/^GTM-[A-Z0-9]+$/.test(id)) return null;
   return (
-    <Script id="gtm" strategy="afterInteractive">
+    <Script id="gtm" strategy="lazyOnload">
       {`(function(w,d,l,i){
   if (navigator.globalPrivacyControl) return;
   w[l]=w[l]||[];
