@@ -2281,3 +2281,49 @@ format:check` passed. No upgrade was run.
   `npm run format:check` passed.
 - Unreachable from the shell: legis.la.gov and doa.louisiana.gov (proxy 403; read with WebFetch, which returns short
   excerpts only). eCFR and the Federal Register API were reachable.
+
+## 2026-12-04 (first run, scheduled 5:40 a.m. ET, started 5:39 a.m. ET)
+
+- No posts were out yet today, so this run had room for 4 explainers. It committed 0 rule changes and 4 explainers (day
+  total 4) in 19729a9. **Not live yet:** Deploy run 47321062081 failed at "Security audit (fail on high or critical)",
+  the same failure as every run since 2026-12-01 (`npm audit --audit-level=high`: 1 critical, cross-spawn 7.0.0 - 7.0.6;
+  8 moderate, including minimatch and next 16.0.0 - 16.4.4). No dependency change was made (outside this run's scope);
+  the posts go live with the first deploy after the owner fixes it.
+- Committed (each drafted by one agent and checked by a separate agent that re-fetched the sources; eCFR Titles 29, 40
+  and 49 up to date as of 2026-12-02; none of the main sections was cited by any post, guide or question file):
+  - `delaware-home-inspector-license-140-hours-75-inspections-exam-40-hours-ce` (explainer, Home inspector licensing; 24
+    Del. C. ch. 41 subch. II on delcode.delaware.gov, 24 DE Admin. Code 4100 as amended through 27 DE Reg. 348
+    (11/01/23) on archive.regulations.delaware.gov, and two Board pages on dpr.delaware.gov). Checker confirmed every
+    quote. Fixes: "most applicants" and "Most new inspectors start as a trainee" removed (Rule 5.1 says "all
+    applicants"; no source gives proportions); "Who can qualify?" now summarizes all of § 4108(a); Rule 9.3 co-signing
+    conditions and the Rule 4.5.1 evidence wording added; private associations line marked as our note. Re-check of
+    the revised passages found no issues. Fees left out; insurance minimums quoted from Rule 4.6.
+  - `cdl-clearinghouse-prohibited-status-state-downgrade-382-725-384-235` (explainer, CDL; eCFR 49 CFR 382.725, 384.235,
+    383.73, 382.501, 382.503). Checker confirmed 25 of 27 quotes. Fixes: periods/commas moved outside two quotes;
+    "downgrade" lowercase as defined; summary no longer says "FMCSA reports" for the application check or
+    "return-to-duty" (not in the cited text); "if permitted by State law" now attached only to 383.73(q)(1) and (q)(2),
+    with (q)(3) error reinstatement having no such condition.
+  - `osha-dip-tank-dipping-coating-requirements-1910-124` (explainer, OSHA general industry safety; eCFR 29 CFR
+    1910.123, 1910.124, 1910.125). Checker confirmed every quote and number. Fixes: unsupported "only knowledge
+    requirement" sentence removed; (c)(2) recirculation conditions, (h)(2) treatment and (j)(4) ventilation/respirators
+    added; summary keeps "during operation" and the prolonged-shutdown inspection; punctuation moved outside two quotes;
+    1910.125 scope reworded to the table's wording.
+  - `lt2-recordkeeping-source-water-treatment-monitoring-141-722` (explainer, Drinking water operator; eCFR 40 CFR
+    141.722, 141.700, 141.701, 141.712, 141.714, 141.717, 141.719, 141.720, 141.33). Checker confirmed all 12 quotes.
+    Fixes: 141.33 added as a source with its 5-year (a) sentence and a plain statement that neither section says how the
+    periods interact; unsourced "Your State may set its own rules" removed; lead sentence uses the rule's wording;
+    141.714(c) options described correctly; link lead-in reworded.
+- Held (not published): `lt2-significant-deficiency-sanitary-survey-epa-response-141-723` (Drinking water operator).
+  Drafted and checked, then dropped for the same reason as on 2026-11-30 and 2026-12-01: the 142.16 sanitary survey post
+  already quotes the same 45-day response. Replaced by the 141.722 post.
+- Topic choice: Wastewater operator, EPA 609, FAA Part 107, Forklift operator and EPA 608 skipped for the reasons in
+  earlier runs; Solar PV skipped as in the 2026-11-24 runs. Home inspector licensing (23) first (Delaware, a state not
+  yet covered); Welding certification (23) skipped again (see the 2026-12-03 third run). Then three 24-explainer topics
+  with uncited eCFR sections found by a script check of the eCFR structure against content/, lib/, app/ and data/ (CDL,
+  OSHA general industry safety, Drinking water operator).
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-12-03 or later) for every CFR part
+  in docs/daily-news.md plus 40 CFR 143 returned nothing (the December 4 issue was not yet out at run time). Sanity
+  check (40 CFR 84 from 2026-05-01) returned the two May 26, 2026 HFC documents.
+- Build: `npm ci` needed; `npm run check` and `npm run format:check` passed.
+- Unreachable from the shell: delcode.delaware.gov and archive.regulations.delaware.gov (read with WebFetch; the full
+  chapter index page timed out, so only Subchapter II was used). eCFR and the Federal Register API were reachable.
