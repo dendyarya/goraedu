@@ -2398,3 +2398,37 @@ format:check` passed. No upgrade was run.
 - Unreachable from the shell: codes.ohio.gov (403) and aws.org (read with WebFetch). The main com.ohio.gov Home
   Inspectors page and its Approved Qualifying Education Providers page failed in WebFetch, so the post rests on the
   statute, the rules and the Board page. eCFR and the Federal Register API were reachable.
+
+## 2026-12-05 (first run, scheduled 5:40 a.m. ET, started 5:40 a.m. ET)
+
+- 0 posts were out today, so this run had room for 4 explainers. It committed 0 rule changes and 4 explainers (day
+  total 4) in ce64096. Deploy run 47511277470 succeeded.
+- Committed (each drafted by one agent and checked by a separate agent that re-fetched the eCFR text, Titles 29, 40 and
+  49 up to date as of 2026-12-03; every main section was cited nowhere on the site before):
+  - `cdl-training-provider-registry-continued-listing-380-719` (explainer, CDL; eCFR 49 CFR 380.719, 380.703, 380.721,
+    380.723, 380.725). Fixes: "biennially means every two years" removed (not in the text); "applicable" kept on the
+    appendix criteria; no claim that the online-only exception explains "if applicable"; 380.725 self-certifications
+    attributed to accepted behind-the-wheel applicants; 380.721 quote completed; 380.723 deadlines now keep the (a)/(e)
+    exceptions, the affirmation date for the 60 days, removal when no response comes within 30 days.
+  - `small-system-combined-filter-effluent-turbidity-limits-141-550-141-551` (explainer, Drinking water operator; eCFR 40
+    CFR 141.550-141.553, 141.570, 141.73, 141.74, 141.2). Fixes: large-system sentence limited to conventional and
+    direct filtration under 141.73(a)(3); 141.73(a)(4) quote placed in its paragraph; "three conditions" count dropped;
+    141.74(c)(1) once-a-day State reduction added with its conditions; "Study further" line tied to 141.570(b).
+  - `osha-crane-ground-conditions-controlling-entity-1926-1402` (explainer, OSHA construction safety; eCFR 29 CFR
+    1926.1402, 1926.1401, 1926.1400). Fixes: summary keeps the marsh/wetlands exception, "with supporting materials if
+    necessary" and the documents-or-otherwise-known scope of the hazard notice; (e) note names only "that person's
+    employer"; "Study further" no longer states facts from uncited sections.
+  - `osha-forging-machines-inspection-maintenance-1910-218` (explainer, OSHA general industry safety; eCFR 29 CFR
+    1910.218, 1910.217). Fixes: hammer ram blocks quoted with the "should meet or exceed" Table O-11 wording (presses
+    under (f) "shall"); "their rules are in 1910.218 instead" (not stated by 1910.217) reworded; trimmed to 885 words.
+- Topic choice: eight topics tied at 25 explainers; the four with eCFR-only sources were taken (CDL, Drinking water
+  operator, OSHA construction safety, OSHA general industry safety). Electrician, Plumbing, Home inspector licensing and
+  Welding certification left for later runs today. Wastewater operator, EPA 609, FAA Part 107, Forklift operator, EPA 608
+  and Solar PV skipped for the reasons in earlier runs.
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-12-04 or later; the December 4
+  issue was indexed, 112 documents) for every CFR part in docs/daily-news.md plus 40 CFR 143 returned nothing; eCFR
+  version history showed no amendment to those parts since 2026-11-25. Sanity check (40 CFR 84 from 2026-05-01) returned
+  the two May 26, 2026 HFC documents.
+- Build: `npm ci` needed; `npm run check` and `npm run format:check` passed.
+- Unreachable: none needed this run (eCFR and the Federal Register API were reachable; osha.gov and fmcsa.dot.gov not
+  used, as they refuse the shell).
