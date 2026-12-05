@@ -2432,3 +2432,45 @@ format:check` passed. No upgrade was run.
 - Build: `npm ci` needed; `npm run check` and `npm run format:check` passed.
 - Unreachable: none needed this run (eCFR and the Federal Register API were reachable; osha.gov and fmcsa.dot.gov not
   used, as they refuse the shell).
+
+## 2026-12-05 (second run, scheduled 12:40 p.m. ET, started 12:39 p.m. ET)
+
+- 4 posts were already out today, so this run had room for 4 explainers (`min(4, 10 - 4)`). It committed 0 rule changes
+  and 4 explainers (day total 8) in 7bfe093. Deploy run 47550625048 succeeded.
+- Committed (each drafted by one agent and checked by a separate agent that re-fetched the sources with WebFetch):
+  - `iowa-class-a-journeyman-electrician-license-paths-exam-18-hours-ce` (explainer, Electrician licensing; IAC
+    481—Chapters 401 and 403 and Iowa Code 103.12, 103.18 on legis.iowa.gov). Fixes: "most often" removed from the
+    summary; 24-month exam window applies to every route; route (d) now says at least 4,000 of the 16,000 hours fall in
+    the five years before applying, verified by a licensed master electrician, with category minimums; route (f) keeps
+    "Holds a current license issued by the board" and master-electrician verification; 401.1(4) and (5) quotes keep the
+    residential-only alternatives and the three-apprentice limit names the license classes; retake education subject
+    added; former chapter 661—502 noted without "transferred". Fees left out.
+  - `north-dakota-journeyman-plumber-license-four-years-7600-hours-exam-ce` (explainer, Plumbing licensing; N.D. Admin.
+    Code 62-02-01 and N.D.C.C. ch. 43-18 on ndlegis.gov; State Plumbing Board FAQ and CE page on ndplumbingboard.gov).
+    Fixes: 43-18-18 described as grounds on which the board may revoke a certificate; six-month application expiry
+    credited to rule 62-02-01-01; screening test keeps its conditions (working in the trade where no state license is
+    required, 1,900 hours a year, four affidavits); owner exception keeps minimum standards and local ordinances; FAQ
+    quoted on its own wording. Fees and reciprocity details left out; the FAQ's "fourth and fifth year" apprentice
+    wording (rule names only the fourth year) left out.
+  - `south-dakota-home-inspector-registration-license-40-hours-exam-24-hours-ce` (explainer, Home inspector licensing;
+    dlr.sd.gov How to Become, study guide, application form and renewal pages; SDCL 36-21C-5 and ARSD 20:74:04:07 on
+    sdlegislature.gov). Fixes: a quote cut off on the DLR page removed; rule title corrected to
+    "Requirements--Exceptions"; License Law Manual named as the guide names it; note that SDCL 36-21C-4 and 36-21C-10
+    were not read. The 2014 law-book PDF (exam score 75) not used as possibly out of date. Fees left out.
+  - `aws-cwi-endorsements-eligibility-exams-do-they-expire` (explainer, Welding certification; aws.org CWI and SCWI
+    Endorsements page and D1.1 endorsement page, AWS's own program; post says AWS is a private body). Fixes: D1.1 quote
+    joined into one sentence; unsourced "four endorsements lead to SCWI" replaced by a link to the earlier SCWI post;
+    prerequisites and timing quotes completed; recertification pointer no longer claims what the pages do not say. Fees
+    left out.
+- Topic choice: the four topics with 25 explainers and no post today (Electrician, Plumbing and Home inspector
+  licensing, Welding certification); new states Iowa, North Dakota (plumbing) and South Dakota (home inspector), and
+  AWS CWI endorsements (not covered before). Wastewater operator, EPA 609, FAA Part 107, Forklift operator, EPA 608 and
+  Solar PV skipped for the reasons in earlier runs.
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-12-04 or later; 214 documents
+  indexed) for every CFR part in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from
+  2026-05-01) returned the two May 26, 2026 HFC documents.
+- Build: `npm ci` needed; `npm run check` and `npm run format:check` passed.
+- Unreachable from the shell: legis.iowa.gov, ndlegis.gov, ndplumbingboard.gov, sdlegislature.gov and aws.org (read
+  with WebFetch; it returns short quotes, so long passages were confirmed phrase by phrase). SDCL 36-21C-4 and
+  36-21C-10 could not be read (WebFetch permission timed out, shell 403). eCFR and the Federal Register API were
+  reachable.
