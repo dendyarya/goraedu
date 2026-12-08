@@ -2474,3 +2474,34 @@ format:check` passed. No upgrade was run.
   with WebFetch; it returns short quotes, so long passages were confirmed phrase by phrase). SDCL 36-21C-4 and
   36-21C-10 could not be read (WebFetch permission timed out, shell 403). eCFR and the Federal Register API were
   reachable.
+
+## 2026-12-08 (second run, scheduled 12:40 p.m. ET, started 12:39 p.m. ET)
+
+- No run was logged since the 2026-12-05 second run, and 0 posts were out today, so this run had room for 4 explainers.
+  It committed 0 rule changes and 4 explainers (day total 4) in f7a78ee. Deploy run 48122373031 succeeded.
+- Committed (each drafted by one agent and checked by a separate agent that re-fetched the eCFR text, Titles 29, 40 and
+  49 up to date as of 2026-12-04; each main section was cited nowhere, or only as "not covered", on the site before):
+  - `cdl-employer-tell-driver-drug-test-result-382-411` (explainer, CDL; eCFR 49 CFR 382.411, 382.217, 382.107,
+    382.301). Fixes: the 382.301(b) exception now attaches only to the pre-employment testing requirement, not to the
+    verified-negative-result sentence; 382.217 quote ended at the source's colon instead of an added period.
+  - `stage-2-tthm-haa5-monitoring-locations-frequency-141-621-141-622` (explainer, Drinking water operator; eCFR 40 CFR
+    141.621, 141.622, 141.620, 141.2). Fixes: comma moved out of the 141.621(a)(1) quote; 141.622(c) quote no longer
+    ends with a period where the sentence continues ("regarding the need for changes..." paraphrased outside it).
+    Table checked row by row against 141.621(a)(2).
+  - `osha-construction-conveyor-stop-switch-warning-signal-lockout-1926-555` (explainer, OSHA construction safety; eCFR
+    29 CFR 1926.555, 1926.6). Fixes: summary now says lockout (or otherwise inoperable) plus a "Do Not Operate" tag,
+    with the full (a)(7) condition; (a)(5) guard and sign scope restored; comma moved out of a 1926.6(a) quote.
+  - `step-bolts-manhole-steps-inspection-spacing-osha-1910-24` (explainer, OSHA general industry safety; eCFR 29 CFR
+    1910.24, 1910.22(d), 1910.21(b)). Fixes: removed the unsupported claim that 1910.23 does not apply to these steps;
+    absence statement limited to what 1910.24 says (no inspector named, no record mentioned); "uniformly spaced" added.
+- Topic choice: eight topics tied at 26 explainers; the four with eCFR-only sources were taken (CDL, Drinking water
+  operator, OSHA construction safety, OSHA general industry safety). Electrician, Plumbing, Home inspector licensing and
+  Welding certification left for the third run. Wastewater operator, EPA 609, FAA Part 107, Forklift operator, EPA 608
+  and Solar PV skipped for the reasons in earlier runs.
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-12-05 or later; 202 documents
+  indexed, the Dec 7 and Dec 8 issues included) for every CFR part in docs/daily-news.md plus 40 CFR 143 returned
+  nothing. eCFR version history showed no amendment to those parts since 2026-11-20 other than the 14 CFR 43/65
+  technical amendment of 2026-11-23 already logged. Sanity check (40 CFR 84 from 2026-05-01) returned the two May 26,
+  2026 HFC documents.
+- Build: `npm ci` needed; `npm run check` and `npm run format:check` passed.
+- Unreachable: none needed this run (eCFR needs `curl --compressed`; osha.gov and fmcsa.dot.gov not used).
