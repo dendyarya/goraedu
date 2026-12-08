@@ -2505,3 +2505,49 @@ format:check` passed. No upgrade was run.
   2026 HFC documents.
 - Build: `npm ci` needed; `npm run check` and `npm run format:check` passed.
 - Unreachable: none needed this run (eCFR needs `curl --compressed`; osha.gov and fmcsa.dot.gov not used).
+
+## 2026-12-08 (third run, scheduled 6:40 p.m. ET, started 6:39 p.m. ET)
+
+- 4 posts were already out today, so this run had room for 4 explainers (`min(4, 10 - 4)`). It committed 0 rule changes
+  and 4 explainers (day total 8) in 7520727. Deploy run 48191164695 succeeded.
+- Committed (each drafted by one agent and checked by a separate agent that re-fetched the sources with WebFetch):
+  - `wyoming-journeyman-electrician-license-8000-hours-576-hours-16-hours-ce` (explainer, Electrician licensing; Wyoming
+    State Fire Marshal Electrical Licensing page, wsfm.wyo.gov). Fixes: the 576-hour schooling quote came from the
+    reciprocal-journeyman section and was replaced by the exam section's own sentence (144 hours a year, DOL-approved
+    apprenticeship); 4,000-hour school credit now keeps "exceeding the 576 hours required"; an invented word removed;
+    employment quote keeps "at all times"; pass-letter wording corrected. No passing score stated (the page's 70%/75%
+    apply only to reciprocity). Fees left out. Montana dropped: board pages conflict (CE 8 hours a year vs 16 per
+    renewal; apprenticeship-only vs 8,000-hour path), rule notice MAR 2025-136 pending, and MCA/ARM pages could not be
+    read (WebFetch permission timed out, shell blocked).
+  - `new-mexico-journeyman-plumber-certificate-two-years-75-percent-exam-16-hours-ce` (explainer, Plumbing licensing;
+    14.6.4 NMAC on srca.nm.gov and the CID Continuing Education page on rld.nm.gov). Fixes: eleven quote and punctuation
+    corrections (B(3), C(1), C(2)(b), C(2)(d), D(5), G(1), G(2), H(3), CID page); military path eligibility made exact
+    per D(2); course approval credited to subsection I. Five points first drafted from WebFetch summaries confirmed in
+    the rule text. Statute 60-13 NMSA, exam content (vendor documents only) and plumber reciprocity not covered; fees
+    left out. CID FAQ page could not be read (WebFetch permission timed out).
+  - `oklahoma-home-inspector-license-90-hours-exam-insurance-8-hours-ce` (explainer, Home inspector licensing;
+    Construction Industries Board home inspector page, Title 59 Act and OAC 158:70 PDFs, application and renewal forms,
+    CIB FAQ on oklahoma.gov). The licensing body is the CIB (Act 858-629(D)), not the Health Department. Fixes:
+    a misattributed Committee quote replaced; testing-vendor sentence matched to the page; insurance described as "in
+    the amount required by rule" (no dollar amount); CE two-hour minimum cited as 158:70-9-5(b)(2), a provider
+    requirement. Fees and insurance amount left out. Lead noted, not published (state rule, not a CFR part): CIB posted
+    proposed 2027 amendments to OAC 158:70 (fees under SB1732, references and definitions; hours, exam, insurance, term
+    and CE unchanged).
+  - `aws-certified-resistance-welding-technician-crwt-eligibility-exam-recertification` (explainer, Welding
+    certification; aws.org CRWT page, AWS's own program; post says AWS is a private body). Fixes: period moved out of a
+    link-label quote; "Certification Application Portal" name kept only for recertification. Fees, the exam user guide
+    and reference books left out.
+- Topic choice: the four topics at 26 explainers with no post today (Electrician, Plumbing and Home inspector licensing,
+  Welding certification); new states Wyoming, New Mexico and Oklahoma, and AWS CRWT (not covered before). eCFR angles
+  for these topics (1926 Subpart J and K, 40 CFR 143, 745 Subpart F) are already covered by the OSHA, water-operator and
+  home-inspector study guides. Wastewater operator, EPA 609, FAA Part 107, Forklift operator, EPA 608 and Solar PV
+  skipped for the reasons in earlier runs.
+- Rule changes: none. Federal Register API search (RULE and PRORULE, published 2026-12-08 or later; the Dec 8 issue was
+  indexed) for every CFR part in docs/daily-news.md plus 40 CFR 143 returned nothing. Sanity check (40 CFR 84 from
+  2026-05-01) returned the two May 26, 2026 HFC documents.
+- Build: `npm ci` needed; `npm run check` and `npm run format:check` passed. Two cards were re-made with shorter
+  titles after the first versions ran into the source box.
+- Unreachable from the shell: wsfm.wyo.gov, *.mt.gov, srca.nm.gov, rld.nm.gov, oklahoma.gov and aws.org (read with
+  WebFetch, which returns short quotes, so long passages were confirmed phrase by phrase). Not read: Montana MCA/ARM,
+  Wyoming rules PDFs (Google Drive links), CID FAQ (WebFetch permission timed out). eCFR and the Federal Register API
+  were reachable.
